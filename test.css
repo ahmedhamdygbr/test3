@@ -1,0 +1,145 @@
+#bg-video {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  z-index: -100; /* عشان يكون ورا كل العناصر */
+  transform: translate(-50%, -50%);
+  object-fit: cover; /* عشان الفيديو ما يتمطش ويحافظ على أبعاده */
+  filter: brightness(0.6); /* اختياري: بيخلي الفيديو أغمق شوية عشان الكلام اللي فوقه يبان */
+}
+.p5{
+  background-color: brown;
+  border-radius: 8px;
+}
+.p5 a{
+  color:aliceblue;
+  padding: 4px;
+  margin: 4px;
+  margin-bottom: 6px;
+  font-size: bold;
+  text-decoration: none;
+
+}
+  /*color:#FF8B5A;*/
+
+.p6{
+  text-align: center;
+  color:#FFDE4D;
+  font-size: 40px;
+  font-family:'Times New Roman', Times, serif;
+  transform: translateY(40vh);
+  animation: aa 1s linear forwards;
+  text-shadow: 2px 2px 2px rgb(12, 10, 10);
+}
+@keyframes aa{
+  from{
+    transform: translateY(100vh);
+  }
+  to{
+  transform: translateY(35vh);
+
+  }
+}
+#ic{
+  animation: spin 4s linear infinite;
+}
+@keyframes spin{
+  from{
+    transform: rotate(0deg);
+  }
+  to{
+    transform: rotate(360deg);
+
+  }
+}
+
+div a img{
+  width:200px;
+  border-radius: 5px;
+  animation: ae 2s linear forwards;
+  margin-left: 130px;
+  display: flex;
+} 
+@keyframes ae{
+  from{
+    transform: translateY(0vh);
+  }
+  to{
+
+  transform: translateY(55vh);
+
+  }
+}
+
+div{
+   display: flex;
+    justify-content:auto;
+    align-items: center;
+}
+.p8{
+ text-align: center;
+  color:#FFDE4D;
+  font-size: 30px;
+  font-family:'Times New Roman', Times, serif;
+  transform: translateY(40vh);
+  animation: ac 2s linear forwards;
+  text-shadow: 2px 2px 2px rgb(12, 10, 10);
+  margin-top: -35px;
+}
+@keyframes ac{
+  from{
+    transform: translateY(100vh);
+  }
+  to{
+  transform: translateY(35vh);
+
+  }
+}
+#p-ic{
+  color:#FFDE4D;
+  
+}
+#se{ margin-left:-45px ;
+    padding: 9px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+
+    outline: none;
+}
+.cu1{
+  text-align: end;
+
+}
+.home{ 
+  
+  color:rgb(7, 7, 7);
+ animation: ah 2s linear forwards;
+  margin-left: 160px;
+  display: flex;
+  margin-top: -20px;
+  font-size: 15px;
+  text-align: center;
+  text-decoration: none;
+} 
+@keyframes ah{
+  from{
+    transform: translateY(0vh);
+  }
+  to{
+
+  transform: translateY(55vh);
+
+  }
+}
+
+
+
+
+
+
+
